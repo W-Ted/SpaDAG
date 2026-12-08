@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-    <a href="https://arxiv.org/abs/ARXIV_ID" target="_blank"><img src="https://img.shields.io/badge/arXiv-ARXIV_ID-b31b1b.svg" alt="arXiv"></a>
+    <a href="https://arxiv.org/abs/2612.09018" target="_blank"><img src="https://img.shields.io/badge/arXiv-2612.09018-b31b1b.svg" alt="arXiv"></a>
     <a href="https://w-ted.github.io/publications/SpaDAG/" target="_blank"><img src="https://img.shields.io/badge/Project-Page-2166AC" alt="Project page"></a>
 </p>
 
@@ -66,7 +66,7 @@ See the [project page](https://w-ted.github.io/publications/SpaDAG/#examples) fo
 @article{wang2026spadag,
   title   = {SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning},
   author  = {Wang, Yuxin and Mi, Zhenxing and Qu, Tianyuan and Xu, Dan},
-  journal = {arXiv preprint arXiv:ARXIV_ID},
+  journal = {arXiv preprint arXiv:2612.09018},
   year    = {2026}
 }
 ```
